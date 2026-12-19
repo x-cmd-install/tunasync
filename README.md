@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,876 · **Forks**: 308 · **Open issues**: 128 · **Contributors**: 30
+- **Stars**: 1,876 · **Forks**: 307 · **Open issues**: 128 · **Contributors**: 30
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 1 | 0 | 0 | 0 | 4 |
-| last180d | 2026-06-21 | 0 | 1 | 4 | 0 | 0 | 4 |
-| 360d | 2025-12-23 | 1 | 4 | 5 | 0 | 0 | 21 |
-| last720d | 2024-12-28 | 5 | 8 | 5 | 9 | 0 | 61 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 1 | 0 | 0 | 0 | 4 |
+| last180d | 2026-06-22 | 0 | 1 | 4 | 0 | 0 | 4 |
+| 360d | 2025-12-24 | 1 | 4 | 5 | 0 | 0 | 21 |
+| last720d | 2024-12-29 | 5 | 8 | 5 | 9 | 0 | 61 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for tunasync lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:45:06Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:48Z._
