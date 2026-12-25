@@ -14,12 +14,12 @@ x install tunasync
 
 ## Code insight
 
-Total: **153,161** lines of code across **70** files in the top 5 languages.
+Total: **153,208** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 142,864 | 0 | 0 | 2 |
-| Go | 9,486 | 359 | 1,384 | 61 |
+| Go | 9,533 | 363 | 1,387 | 61 |
 | Bitbake | 760 | 15 | 120 | 5 |
 | Makefile | 20 | 1 | 8 | 1 |
 | Zsh | 12 | 0 | 3 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.0` (2026-04-13)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 1,877 · **Forks**: 307 · **Open issues**: 128 · **Contributors**: 31
+- **Stars**: 1,876 · **Forks**: 308 · **Open issues**: 127 · **Contributors**: 32
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 68 · **Open PRs**: 5 · **Closed issues**: 119 · **Open issues**: 9 · **Commits**: 543
+- **Releases**: 30 · **Merged PRs**: 70 · **Open PRs**: 5 · **Closed issues**: 118 · **Open issues**: 9 · **Commits**: 545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-25 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-25 | 0 | 3 | 0 | 0 | 0 | 6 |
-| last180d | 2026-06-27 | 0 | 3 | 4 | 0 | 0 | 6 |
-| 360d | 2025-12-29 | 1 | 6 | 5 | 0 | 0 | 23 |
-| last720d | 2025-01-03 | 5 | 10 | 5 | 9 | 0 | 64 |
+| 30d | 2026-11-25 | 0 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-26 | 0 | 4 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-26 | 0 | 5 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-28 | 0 | 5 | 4 | 0 | 0 | 8 |
+| 360d | 2025-12-30 | 1 | 8 | 5 | 0 | 0 | 25 |
+| last720d | 2025-01-04 | 5 | 12 | 5 | 9 | 0 | 66 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for tunasync lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:31:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:39:23Z._
