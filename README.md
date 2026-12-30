@@ -24,6 +24,16 @@ Total: **153,370** lines of code across **70** files in the top 5 languages.
 | Makefile | 20 | 1 | 8 | 1 |
 | Zsh | 12 | 0 | 3 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.2 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (4/10) — Found 5/12 approved changesets -- score normalized to 4
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/tuna/tunasync>
@@ -47,12 +57,12 @@ Total: **153,370** lines of code across **70** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 6 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-30 | 0 | 6 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-30 | 0 | 7 | 0 | 0 | 0 | 11 |
-| last180d | 2026-07-02 | 0 | 7 | 4 | 0 | 0 | 11 |
-| 360d | 2026-01-03 | 1 | 10 | 5 | 0 | 0 | 28 |
-| last720d | 2025-01-08 | 5 | 14 | 5 | 9 | 0 | 69 |
+| 30d | 2026-11-30 | 0 | 6 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-31 | 0 | 6 | 0 | 0 | 0 | 7 |
+| 90d | 2026-10-01 | 0 | 7 | 0 | 0 | 0 | 11 |
+| last180d | 2026-07-03 | 0 | 7 | 3 | 0 | 0 | 11 |
+| 360d | 2026-01-04 | 1 | 10 | 5 | 0 | 0 | 28 |
+| last720d | 2025-01-09 | 5 | 14 | 5 | 9 | 0 | 69 |
 
 ## Release assets
 
@@ -72,4 +82,4 @@ Install metadata for tunasync lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:30:31Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:56Z._

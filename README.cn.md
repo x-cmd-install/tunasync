@@ -24,6 +24,16 @@ x install tunasync
 | Makefile | 20 | 1 | 8 | 1 |
 | Zsh | 12 | 0 | 3 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.2 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (4/10) — Found 5/12 approved changesets -- score normalized to 4
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/tuna/tunasync>
@@ -47,12 +57,12 @@ x install tunasync
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 6 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-30 | 0 | 6 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-30 | 0 | 7 | 0 | 0 | 0 | 11 |
-| last180d | 2026-07-02 | 0 | 7 | 4 | 0 | 0 | 11 |
-| 360d | 2026-01-03 | 1 | 10 | 5 | 0 | 0 | 28 |
-| last720d | 2025-01-08 | 5 | 14 | 5 | 9 | 0 | 69 |
+| 30d | 2026-11-30 | 0 | 6 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-31 | 0 | 6 | 0 | 0 | 0 | 7 |
+| 90d | 2026-10-01 | 0 | 7 | 0 | 0 | 0 | 11 |
+| last180d | 2026-07-03 | 0 | 7 | 3 | 0 | 0 | 11 |
+| 360d | 2026-01-04 | 1 | 10 | 5 | 0 | 0 | 28 |
+| last720d | 2025-01-09 | 5 | 14 | 5 | 9 | 0 | 69 |
 
 ## Release 资产
 
@@ -72,4 +82,4 @@ tunasync 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:30:31Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:02:56Z._
